@@ -1,0 +1,16 @@
+region,rank_in_region,claim_id,product,claim_amount
+Central,1,C501007,Health,16575.35
+Central,2,C500887,Home,13902.57
+Central,3,C500734,Home,13072.28
+East,1,C500264,Home,17092.25
+East,2,C500444,Home,14685.34
+East,3,C501173,Health,13934.48
+North,1,C500999,Home,22163.97
+North,2,C501215,Home,18066.34
+North,3,C501200,Health,14518.02
+South,1,C501302,Home,18138.6
+South,2,C500955,Home,13654.12
+South,3,C500988,Health,12657.01
+West,1,C501117,Home,15772.07
+West,2,C500563,Health,13383.91
+West,3,C500045,Home,12895.86

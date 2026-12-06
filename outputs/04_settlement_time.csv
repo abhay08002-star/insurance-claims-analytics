@@ -1,0 +1,5 @@
+product,settled_claims,avg_days,max_days,flag
+Travel,36,31.7,59.0,Slower than average
+Motor,428,31.4,59.0,Slower than average
+Health,350,31.1,59.0,On or below average
+Home,111,30.3,59.0,On or below average

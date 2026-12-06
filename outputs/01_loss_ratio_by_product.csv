@@ -1,0 +1,5 @@
+product,policies,settled_claims,claim_frequency,total_premium,total_paid,loss_ratio
+Home,979,111,0.113,619888.0,779618.0,1.258
+Motor,2023,428,0.212,1694856.0,1327594.0,0.783
+Health,1505,350,0.233,1903297.0,1467809.0,0.771
+Travel,493,36,0.073,78601.0,34167.0,0.435
